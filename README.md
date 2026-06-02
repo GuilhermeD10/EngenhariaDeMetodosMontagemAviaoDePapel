@@ -1,19 +1,24 @@
 # Engenharia de Métodos e Processos na Montagem de um Avião de Papel
-
 Projeto desenvolvido na disciplina de Introdução a Engenharia, com o objetivo de aplicar conceitos de análise, padronização e melhoria contínua de processos por meio do estudo da montagem de um avião de papel.
 
 # Índice
 * [Objetivo do Projeto](#objetivo-do-projeto)
 * [Equipe](#Equipe)
-* [Backlog do produto](#Product-Backlog)
-* [Competências desenvolvidas](#competências-desenvolvidas)
+* [Ferramentas utilizadas](#Ferramentas-Utilizadas)
 * [Registro das Sprints](#Registro-das-Sprints)
 
 
-# Projeto (API) 
-Projeto pedagógico alicerçado na Metodologia API para ensino-aprendizado focado no desenvolvimento de competências e fundamentada nos pilares de aprendizado com problemas reais (RPBL), validação externa e mentalidade ágil. 
-Uso de estratégias para entender o problema, conceber uma solução viável ao desenvolver e implementar o MVP seguido de sua operação (CDIO). 
-Os resultados dos projetos devem obedecer ao Aviso Legal disponível no site da Fatec SJC com definição das datas do kickoff e das sprint
+# Objetivo do Projeto
+Este projeto tem como objetivo aplicar os conceitos de Engenharia de Métodos e Processos na montagem de um avião de papel, por meio da análise das etapas de fabricação, estudo de tempos e movimentos (cronoanálise), padronização do método de trabalho e avaliação do desempenho do produto final.
+
+Para isso, foram realizados:
+
+* Mapeamento detalhado das etapas de montagem;
+* Elaboração de instruções de trabalho escritas e ilustradas;
+* Cronoanálise das operações executadas;
+* Identificação de oportunidades de melhoria no processo;
+* Testes de voo para avaliação do desempenho do avião;
+* Comparação dos resultados obtidos após as otimizações propostas.
 
 # Equipe
 | Nome                                  |                                                                                                                                                      LinkedIn & GitHub                                                                                                                                                      |
@@ -25,25 +30,27 @@ Os resultados dos projetos devem obedecer ao Aviso Legal disponível no site da 
  Iran Ricardo               |   [![Linkedin Badge](https://img.shields.io/badge/Linkedin-blue?style=flat-square&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/iran-ricardo-a308a2288?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app) [![GitHub Badge](https://img.shields.io/badge/GitHub-111217?style=flat-square&logo=github&logoColor=white)](https://github.com/iranbragion)   |   
  Amauri D Santos       |           [![Linkedin Badge](https://img.shields.io/badge/Linkedin-blue?style=flat-square&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/amauri-d-santos-2091b8346?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3B%2BrJM7q0jRzaifHjzoDJOIQ%3D%3D) [![GitHub Badge](https://img.shields.io/badge/GitHub-111217?style=flat-square&logo=github&logoColor=white)](https://github.com/amauridsantos77)    
 
-# Objetivo do Projeto
-Este projeto tem como objetivo ajudar e facilitar na utilização da plataforma GitHub, visando:
-* Centralizar os trabalhos e projetos;
-* Organizar e estruturar as informações;
-* Versionar e controlar as alterações;
-* Facilitar o compartilhamento e feedback;
-* Desenvolver habilidades técnicas.
+## Ferramentas Utilizadas
 
+* Papel sulfite A4
+* Régua
+* Cronômetro
+* Microsoft Word
 
-## Tecnologias Utilizadas
+# Metodologia
 
-* Jira Software
-* Power BI
-* Microsoft Excel
-* Slack
-* Python (Colab)
-* Mysql
+O projeto foi desenvolvido a partir do fornecimento da matéria-prima (folhas de papel), seguindo as etapas:
+
+1. Definição do modelo de avião;
+2. Montagem inicial;
+3. Mapeamento do processo;
+4. Cronometragem das atividades;
+5. Elaboração do passo a passo escrito;
+6. Desenvolvimento do guia ilustrado de montagem;
+7. Proposição de melhorias;
+8. Realização dos testes de voo;
+9. Análise dos resultados.
+  
 
 # Documentos
-
-|-------------------|------------|----------|-----------|
 | [Relatórios](MVP/sp1.md)  |
