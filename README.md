@@ -1,4 +1,4 @@
-Engenharia de Métodos e Processos na Montagem de um Avião de Papel
+# Engenharia de Métodos e Processos na Montagem de um Avião de Papel
 
 Projeto desenvolvido na disciplina de Introdução a Engenharia, com o objetivo de aplicar conceitos de análise, padronização e melhoria contínua de processos por meio do estudo da montagem de um avião de papel.
 
