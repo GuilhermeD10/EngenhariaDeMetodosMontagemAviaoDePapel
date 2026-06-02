@@ -5,7 +5,6 @@ Projeto desenvolvido na disciplina de Introdução a Engenharia, com o objetivo 
 * [Objetivo do Projeto](#objetivo-do-projeto)
 * [Equipe](#Equipe)
 * [Ferramentas utilizadas](#Ferramentas-Utilizadas)
-* [Registro das Sprints](#Registro-das-Sprints)
 
 
 # Objetivo do Projeto
@@ -36,21 +35,6 @@ Para isso, foram realizados:
 * Régua
 * Cronômetro
 * Microsoft Word
-
-# Metodologia
-
-O projeto foi desenvolvido a partir do fornecimento da matéria-prima (folhas de papel), seguindo as etapas:
-
-1. Definição do modelo de avião;
-2. Montagem inicial;
-3. Mapeamento do processo;
-4. Cronometragem das atividades;
-5. Elaboração do passo a passo escrito;
-6. Desenvolvimento do guia ilustrado de montagem;
-7. Proposição de melhorias;
-8. Realização dos testes de voo;
-9. Análise dos resultados.
-  
 
 # Documentos
 | [Relatórios](MVP/sp1.md)  |
