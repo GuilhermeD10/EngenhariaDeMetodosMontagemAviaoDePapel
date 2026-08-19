@@ -1,5 +1,5 @@
 # Engenharia de Métodos e Processos na Montagem de um Avião de Papel
-Projeto desenvolvido na disciplina de Introdução a Engenharia, com o objetivo de aplicar conceitos de análise, padronização e melhoria contínua de processos por meio do estudo da montagem de um avião de papel.
+Projeto desenvolvido na disciplina de Introdução a Engenharia, ministrada pelo Professor Roque Antônio de Moura, com o objetivo de aplicar conceitos de análise, padronização e melhoria contínua de processos por meio do estudo da montagem de um avião de papel.
 
 # Índice
 * [Objetivo do Projeto](#objetivo-do-projeto)
@@ -38,3 +38,4 @@ Para isso, foram realizados:
 
 # Documentos
 
+[Engenharia de métodos - Avião de papel (1).docx_20260617_084457_0000.pdf](https://github.com/user-attachments/files/31233696/Engenharia.de.metodos.-.Aviao.de.papel.1.docx_20260617_084457_0000.pdf)
